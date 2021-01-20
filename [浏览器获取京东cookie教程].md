@@ -10,7 +10,7 @@
 
 1. 电脑浏览器打开京东网址 [https://m.jd.com/](https://m.jd.com/)
 2. 按键盘F12键打开开发者工具，然后点下图中的图标
- ![切换到手机模式](../icon/jd1.jpg)
+ ![切换到手机模式](https://github.com/allabandon/Dream/blob/master/icon/jd1.jpg)
 3. 此时是未登录状态(使用手机短信验证码登录)，如已登录请忽略此步骤
      - 使用手机短信验证码登录(此方式cookie有效时长大概31天，其他登录方式比较短)
 4. 登录后，选择Network,有很多链接的话点箭头这里清空下
