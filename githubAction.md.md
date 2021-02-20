@@ -1,0 +1,1 @@
+目前因为云函数改版升级，原GitHub Action部署云函数方案需要作出相应调整，secret变量新增SCF_REGION和TENCENT_FUNCTION_NAME。SCF_REGION用于控制部署区域的选择，具体参数代码填写可以自行查找官方说明 地域和可用区 TENCENT_FUNCTION_NAME用于控制部署到云函数后函数名的命名。
