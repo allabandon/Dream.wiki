@@ -12,7 +12,7 @@
 
 ![set_up_workflow](https://github.com/allabandon/Dream/blob/master/icon/set_up_workflow.png)
 
-复制https://raw.githubusercontent.com/allabandon/MyActions/main/.github/workflows/repo-sync.yml 里面的代码
+复制https://raw.githubusercontent.com/allabandon/Dream/master/icon/repo-sync.txt 里面的代码
 
 复制完毕后直接点击右上角的`Start commit`后直接`Commit new file`即可
 
