@@ -25,8 +25,13 @@ sudo yum remove docker \
 ----------------------------------安装下载Docker依赖的工具--------------------------------------------
 
 sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+
 --------------------------------（可选）添加阿里云的软件源----------------------------------------------
 
 sudo yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
 
---------------------------------（可选）添加阿里云的软件源----------------------------------------------
+--------------------------------升级以及更新yum缓存----------------------------------------------
+
+sudo yum updata
+
+sudo yum makecache fast
