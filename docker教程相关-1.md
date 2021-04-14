@@ -11,6 +11,10 @@ apt remove -y git perl moreutils nodejs npm 或 yum remove -y git perl moreutils
 
 docker rmi -f registry.cn-hangzhou.aliyuncs.com/supermanito/jd   #删除容器镜像
 
+一键部署docker命令
+
+bash <(curl -sSL https://raw.githubusercontent.com/allabandon/Dream/master/docker/Docker.sh)
+
 --------------------------------------移除docker依赖相关-----------------------------------------------
 sudo yum remove docker \
                   docker-client \
