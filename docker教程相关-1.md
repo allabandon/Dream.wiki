@@ -22,6 +22,7 @@ sudo yum remove docker \
                   docker-selinux \
                   docker-engine-selinux \
                   docker-engine
+
 ----------------------------------安装下载Docker依赖的工具--------------------------------------------
 
 sudo yum install -y yum-utils device-mapper-persistent-data lvm2
