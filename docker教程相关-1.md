@@ -11,7 +11,7 @@ apt remove -y git perl moreutils nodejs npm 或 yum remove -y git perl moreutils
 
 docker rmi -f registry.cn-hangzhou.aliyuncs.com/supermanito/jd   #删除容器镜像
 
---------------------------------------移除docker依赖相关-----------------------------------------------------
+--------------------------------------移除docker依赖相关-----------------------------------------------
 sudo yum remove docker \
                   docker-client \
                   docker-client-latest \
@@ -22,4 +22,8 @@ sudo yum remove docker \
                   docker-selinux \
                   docker-engine-selinux \
                   docker-engine
-----------------------------------------------
+----------------------------------安装下载Docker依赖的工具--------------------------------------------
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+--------------------------------（可选）添加阿里云的软件源----------------------------------------------
+sudo yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
+--------------------------------（可选）添加阿里云的软件源----------------------------------------------
